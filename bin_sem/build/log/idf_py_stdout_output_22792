@@ -1,0 +1,90 @@
+[1/5] cmd.exe /C "cd /D D:\Repositorios\STR\bin_sem\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/Repositorios/STR/bin_sem/build/partition_table/partition-table.bin D:/Repositorios/STR/bin_sem/build/bin_sem.bin"
+bin_sem.bin binary size 0x2ac60 bytes. Smallest app partition is 0x100000 bytes. 0xd53a0 bytes (83%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D D:\Repositorios\STR\bin_sem\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 D:/Repositorios/STR/bin_sem/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5600 bytes. 0x1a00 bytes (23%) free.
+[2/3] cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.3.1\components\esptool_py && C:\Espressif\tesptool.py --chip esp32s2 -p COM8 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 bin_sem.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.8.1
+Serial port COM8
+Connecting........
+Chip is ESP32-S2 (revision v0.0)
+Features: WiFi, No Embedded Flash, No Embedded PSRAM, ADC and temperature sensor calibration in BLK2 of efuse V2
+Crystal is 40MHz
+MAC: 60:55:f9:d9:35:a4
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00006fff...
+Flash will be erased from 0x00010000 to 0x0003afff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 22016 bytes to 13515...
+Writing at 0x00001000... (14 %)
+Writing at 0x0000255d... (28 %)
+Writing at 0x000031f4... (42 %)
+Writing at 0x00003d9c... (57 %)
+Writing at 0x000048ae... (71 %)
+Writing at 0x000052a1... (85 %)
+Writing at 0x00005e63... (100 %)
+Wrote 22016 bytes (13515 compressed) at 0x00001000 in 0.4 seconds (effective 476.0 kbit/s)...
+Hash of data verified.
+Compressed 175200 bytes to 93199...
+Writing at 0x00010000... (2 %)
+Writing at 0x000112a5... (4 %)
+Writing at 0x00012cb5... (6 %)
+Writing at 0x000143f7... (8 %)
+Writing at 0x00015c3c... (10 %)
+Writing at 0x000170fb... (13 %)
+Writing at 0x000189f9... (15 %)
+Writing at 0x0001a6b7... (17 %)
+Writing at 0x0001b84a... (19 %)
+Writing at 0x0001c2c9... (21 %)
+Writing at 0x0001cd0d... (23 %)
+Writing at 0x0001d8a0... (26 %)
+Writing at 0x0001e530... (28 %)
+Writing at 0x0001f1dd... (30 %)
+Writing at 0x0001fc8d... (32 %)
+Writing at 0x000208b5... (34 %)
+Writing at 0x0002144e... (36 %)
+Writing at 0x00021f02... (39 %)
+Writing at 0x00022988... (41 %)
+Writing at 0x00023586... (43 %)
+Writing at 0x0002426e... (45 %)
+Writing at 0x00024d11... (47 %)
+Writing at 0x000258d8... (50 %)
+Writing at 0x0002667d... (52 %)
+Writing at 0x00027272... (54 %)
+Writing at 0x00027d2b... (56 %)
+Writing at 0x000287ee... (58 %)
+Writing at 0x000292a8... (60 %)
+Writing at 0x00029e20... (63 %)
+Writing at 0x0002aa97... (65 %)
+Writing at 0x0002bf30... (67 %)
+Writing at 0x0002d120... (69 %)
+Writing at 0x0002e96b... (71 %)
+Writing at 0x0002f4ce... (73 %)
+Writing at 0x0002ff62... (76 %)
+Writing at 0x00030d9d... (78 %)
+Writing at 0x000331c3... (80 %)
+Writing at 0x00033e11... (82 %)
+Writing at 0x00034810... (84 %)
+Writing at 0x00035525... (86 %)
+Writing at 0x000361d1... (89 %)
+Writing at 0x00036ec2... (91 %)
+Writing at 0x000380be... (93 %)
+Writing at 0x00038b63... (95 %)
+Writing at 0x00039721... (97 %)
+Writing at 0x0003a4c5... (100 %)
+Wrote 175200 bytes (93199 compressed) at 0x00010000 in 1.5 seconds (effective 960.4 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 366.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+ools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=C:/Espressif/frameworks/esp-idf-v5.3.1 -D SERIAL_TOOL=C:/Espressif/python_env/idf5.3_py3.11_env/Scripts/python.exe;;C:/Espressif/frameworks/esp-idf-v5.3.1/components/esptool_py/esptool/esptool.py;--chip;esp32s2 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=D:/Repositorios/STR/bin_sem/build -P C:/Espressif/frameworks/esp-idf-v5.3.1/components/esptool_py/run_serial_tool.cmake"

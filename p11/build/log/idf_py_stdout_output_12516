@@ -1,0 +1,348 @@
+Hi�J��ѹesp32: SPIets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15644
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.3-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Oct 13 2025 10:12:58[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v1.0[0m
+[0;32mI (39) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09bach ( 39852) map[0m
+[0;32mI (118) esp_image: segment 1: paddr=00019bd4 vaddr=3ffb0000 size=02314h (  8980) load[0m
+[0;32mI (122) esp_image: segment 2: paddr=0001bef0 vaddr=40080000 size=04128h ( 16680) load[0m
+[0;32mI (130) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=14154h ( 82260) map[0m
+[0;32mI (161) esp_image: segment 4: paddr=0003417c vaddr=40084128 size=08ac4h ( 35524) load[0m
+[0;32mI (181) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (181) boot: Disabling RNG early entropy source...[0m
+[0;32mI (194) cpu_start: Multicore app[0m
+[0;32mI (202) cpu_start: Pro cpu start user code[0m
+[0;32mI (202) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (202) app_init: Application information:[0m
+[0;32mI (205) app_init: Project name:     p11[0m
+[0;32mI (209) app_init: App version:      1[0m
+[0;32mI (214) app_init: Compile time:     Oct 13 2025 10:11:49[0m
+[0;32mI (220) app_init: ELF file SHA256:  d547103b7...[0m
+[0;32mI (225) app_init: ESP-IDF:          v5.3.3-dirty[0m
+[0;32mI (230) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (235) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (240) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (245) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (252) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (258) heap_init: At 3FFB2BE8 len 0002D418 (181 KiB): DRAM[0m
+[0;32mI (264) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (271) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (277) heap_init: At 4008CBEC len 00013414 (77 KiB): IRAM[0m
+[0;32mI (285) spi_flash: detected chip: generic[0m
+[0;32mI (288) spi_flash: flash io: dio[0m
+[0;32mI (293) main_task: Started on CPU0[0m
+[0;32mI (303) main_task: Calling app_main()[0m
+[0;32mI (303) main_task: Returned from app_main()[0m
+[0;32mI (703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (1303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (1903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (2503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (3103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (3703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (4303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (4903) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (5703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (6303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (6903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (7503) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (8103) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (8703) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (9303) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (9903) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (10503) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (11103) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (11703) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (12703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (13303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (13903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (14503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (15103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (15703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (16303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (16903) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (17503) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (18103) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (18703) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (19503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (20103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (20703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (21303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (21903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (22703) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (23303) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (23903) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (24503) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (25503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (26103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (26703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (27303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (27903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (28503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (29103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (29703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (30303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (30903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (31503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (32103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (32703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (33303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (33903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (34503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (35503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (36103) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (37103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (37703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (38303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (38903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (39503) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (40103) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (40703) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (41503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (42103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (42703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (43303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (43903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (44503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (45103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (45703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (46303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (46903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (47503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (48103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (48703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (49303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (49903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (50503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (51103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (51703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (52303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (52903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (53503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (54103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (54703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (55303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (55903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (56503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (57103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (57703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (58303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (58903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (59503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (60103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (60703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (61303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (61903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (62503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (63103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (63703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (64303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (64903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (65503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (66103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (66703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (67303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (67903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (68503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (69103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (69703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (70303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (70903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (71503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (72103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (72703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (73303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (73903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (74503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (75103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (75703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (76303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (76903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (77503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (78103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (78703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (79303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (79903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (80503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (81103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (81703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (82303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (82903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (83503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (84103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (84703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (85303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (85903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (86503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (87103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (87703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (88303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (88903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (89503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (90303) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (90903) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (91503) BOMBA: Nível baixo — bomba DESLIGADA[0m
+[0;32mI (92103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (92703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (93303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (93903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (94503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (95103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (95703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (96303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (96903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (97503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (98103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (98703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (99303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (99903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (100503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (101103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (101703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (102303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (102903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (103503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (104103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (104703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (105303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (105903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (106503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (107103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (107703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (108303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (108903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (109503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (110103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (110703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (111303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (111903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (112503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (113103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (113703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (114303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (114903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (115503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (116103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (116703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (117303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (117903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (118503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (119103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (119703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (120303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (120903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (121503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (122103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (122703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (123303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (123903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (124503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (125103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (125703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (126303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (126903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (127503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (128103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (128703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (129303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (129903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (130503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (131103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (131703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (132303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (132903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (133503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (134103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (134703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (135303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (135903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (136503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (137103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (137703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (138303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (138903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (139503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (140103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (140703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (141303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (141903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (142503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (143103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (143703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (144303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (144903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (145503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (146103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (146703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (147303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (147903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (148503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (149103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (149703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (150303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (150903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (151503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (152103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (152703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (153303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (153903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (154503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (155103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (155703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (156303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (156903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (157503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (158103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (158703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (159303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (159903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (160503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (161103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (161703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (162303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (162903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (163503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (164103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (164703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (165303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (165903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (166503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (167103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (167703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (168303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (168903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (169503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (170103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (170703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (171303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (171903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (172503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (173103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (173703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (174303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (174903) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (175503) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (176103) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (176703) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (177303) BOMBA: Nível alto detectado — bomba LIGADA[0m
+[0;32mI (177903) BOMBA: Nível alto detectado — bomba LIGADA[0m

@@ -1,0 +1,134 @@
+[0;32mI (30) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Sep  7 2025 19:47:39[0m
+[0;32mI (31) boot: chip revision: v0.0[0m
+[0;32mI (31) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (31) boot.esp32s2: SPI Flash Size : 2MB[0m
+[0;32mI (31) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (32) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (33) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (34) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (35) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (36) boot: End of partition table[0m
+[0;32mI (36) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=08d64h ( 36196) map[0m
+[0;32mI (44) esp_image: segment 1: paddr=00018d8c vaddr=3ffbfd80 size=01bach (  7084) load[0m
+[0;32mI (47) esp_image: segment 2: paddr=0001a940 vaddr=40024000 size=056d8h ( 22232) load[0m
+[0;32mI (53) esp_image: segment 3: paddr=00020020 vaddr=40080020 size=133f0h ( 78832) map[0m
+[0;32mI (69) esp_image: segment 4: paddr=00033418 vaddr=400296d8 size=066a8h ( 26280) load[0m
+[0;32mI (81) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (83) boot: Disabling RNG early entropy source...[0m
+[0;32mI (103) main_task: Started on CPU0[0m
+[0;32mI (103) main_task: Calling app_main()[0m
+[0;32mI (103) I2C: Leitura de temperatura[0m
+[0;32mI (103) Le Sensor: Temperatura: 26.900009
+[0m
+[0;32mI (113) Display: Escreve no display:[0m
+[0;32mI (113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 26.900009
+[0;32mI (103) main_task: Returned from app_main()[0m
+[0;32mI (1113) I2C: Leitura de temperatura[0m
+[0;32mI (1113) Le Sensor: Temperatura: 25.054184
+[0m
+[0;32mI (2123) I2C: Leitura de temperatura[0m
+[0;32mI (2123) Le Sensor: Temperatura: 25.914906
+[0m
+[0;32mI (3133) I2C: Leitura de temperatura[0m
+[0;32mI (3133) Le Sensor: Temperatura: 25.547848
+[0m
+[0;32mI (4143) I2C: Leitura de temperatura[0m
+[0;32mI (4143) Le Sensor: Temperatura: 23.784288
+[0m
+[0;32mI (5113) Display: Escreve no display:[0m
+[0;32mI (5113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 23.784288
+[0;32mI (5153) I2C: Leitura de temperatura[0m
+[0;32mI (5153) Le Sensor: Temperatura: 22.577322
+[0m
+[0;32mI (6163) I2C: Leitura de temperatura[0m
+[0;32mI (6163) Le Sensor: Temperatura: 22.073822
+[0m
+[0;32mI (7173) I2C: Leitura de temperatura[0m
+[0;32mI (7173) Le Sensor: Temperatura: 26.262619
+[0m
+[0;32mI (8183) I2C: Leitura de temperatura[0m
+[0;32mI (8183) Le Sensor: Temperatura: 23.401270
+[0m
+[0;32mI (9193) I2C: Leitura de temperatura[0m
+[0;32mI (9193) Le Sensor: Temperatura: 28.438519
+[0m
+[0;32mI (10113) Display: Escreve no display:[0m
+[0;32mI (10113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 28.438519
+[0;32mI (10203) I2C: Leitura de temperatura[0m
+[0;32mI (10203) Le Sensor: Temperatura: 20.687780
+[0m
+[0;32mI (11213) I2C: Leitura de temperatura[0m
+[0;32mI (11213) Le Sensor: Temperatura: 24.099068
+[0m
+[0;32mI (12223) I2C: Leitura de temperatura[0m
+[0;32mI (12223) Le Sensor: Temperatura: 28.799940
+[0m
+[0;32mI (13233) I2C: Leitura de temperatura[0m
+[0;32mI (13233) Le Sensor: Temperatura: 23.194803
+[0m
+[0;32mI (14243) I2C: Leitura de temperatura[0m
+[0;32mI (14243) Le Sensor: Temperatura: 29.805681
+[0m
+[0;32mI (15113) Display: Escreve no display:[0m
+[0;32mI (15113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 29.805681
+[0;32mI (15253) I2C: Leitura de temperatura[0m
+[0;32mI (15253) Le Sensor: Temperatura: 20.850048
+[0m
+[0;32mI (16263) I2C: Leitura de temperatura[0m
+[0;32mI (16263) Le Sensor: Temperatura: 29.076290
+[0m
+[0;32mI (17273) I2C: Leitura de temperatura[0m
+[0;32mI (17273) Le Sensor: Temperatura: 21.025095
+[0m
+[0;32mI (18283) I2C: Leitura de temperatura[0m
+[0;32mI (18283) Le Sensor: Temperatura: 29.219776
+[0m
+[0;32mI (19293) I2C: Leitura de temperatura[0m
+[0;32mI (19293) Le Sensor: Temperatura: 25.075512
+[0m
+[0;32mI (20113) Display: Escreve no display:[0m
+[0;32mI (20113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 25.075512
+[0;32mI (20303) I2C: Leitura de temperatura[0m
+[0;32mI (20303) Le Sensor: Temperatura: 28.722893
+[0m
+[0;32mI (21313) I2C: Leitura de temperatura[0m
+[0;32mI (21313) Le Sensor: Temperatura: 23.332598
+[0m
+[0;32mI (22323) I2C: Leitura de temperatura[0m
+[0;32mI (22323) Le Sensor: Temperatura: 26.924095
+[0m
+[0;32mI (23333) I2C: Leitura de temperatura[0m
+[0;32mI (23333) Le Sensor: Temperatura: 25.569462
+[0m
+[0;32mI (24343) I2C: Leitura de temperatura[0m
+[0;32mI (24343) Le Sensor: Temperatura: 23.619152
+[0m
+[0;32mI (25113) Display: Escreve no display:[0m
+[0;32mI (25113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 23.619152
+[0;32mI (25353) I2C: Leitura de temperatura[0m
+[0;32mI (25353) Le Sensor: Temperatura: 20.319939
+[0m
+[0;32mI (26363) I2C: Leitura de temperatura[0m
+[0;32mI (26363) Le Sensor: Temperatura: 28.585110
+[0m
+[0;32mI (27373) I2C: Leitura de temperatura[0m
+[0;32mI (27373) Le Sensor: Temperatura: 20.989845
+[0m
+[0;32mI (28383) I2C: Leitura de temperatura[0m
+[0;32mI (28383) Le Sensor: Temperatura: 28.770676
+[0m
+[0;32mI (29393) I2C: Leitura de temperatura[0m
+[0;32mI (29393) Le Sensor: Temperatura: 24.492588
+[0m
+[0;32mI (30113) Display: Escreve no display:[0m
+[0;32mI (30113) I2C: Escrita no LCD[0m
+TELA LCD: Temperatura Ambinete = 24.492588

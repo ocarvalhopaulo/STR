@@ -1,0 +1,7 @@
+Command list: dfu-util;-d;303a:2;-D;D:/Repositorios/STR/ex_mutex/build/dfu.bin
+Cannot open DFU device 303a:0002 found on devnum 5 (LIBUSB_ERROR_NOT_FOUND)
+No DFU capable USB device available
+CMake Error at C:/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/run_dfu_util.cmake:27 (message):
+  dfu-util failed
+
+

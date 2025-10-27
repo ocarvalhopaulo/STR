@@ -1,0 +1,31 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D D:\Repositorios\STR\ex_task\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 D:/Repositorios/STR/ex_task/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5780 bytes. 0x1880 bytes (22%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ex_task.c.obj
+D:/Repositorios/STR/ex_task/main/ex_task.c: In function 'app_main':
+D:/Repositorios/STR/ex_task/main/ex_task.c:24:40: warning: passing argument 4 of 'xTaskCreate' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   24 |   xTaskCreate(&task1, "leitura", 1024, "Task 1", 1, NULL);
+      |                                        ^~~~~~~~
+In file included from C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/esp_additions/include/freertos/idf_additions.h:20,
+                 from C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/include/freertos/FreeRTOS.h:1533,
+                 from D:/Repositorios/STR/ex_task/main/ex_task.c:3:
+C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:374:42: note: expected 'void * const' but argument is of type 'const char *'
+  374 |                             void * const pvParameters,
+      |                             ~~~~~~~~~~~~~^~~~~~~~~~~~
+D:/Repositorios/STR/ex_task/main/ex_task.c:25:40: warning: passing argument 4 of 'xTaskCreate' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   25 |   xTaskCreate(&task2, "Display", 1024, "Task 2", 1, NULL);
+      |                                        ^~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:374:42: note: expected 'void * const' but argument is of type 'const char *'
+  374 |                             void * const pvParameters,
+      |                             ~~~~~~~~~~~~~^~~~~~~~~~~~
+[3/7] Linking C static library esp-idf\main\libmain.a
+[4/7] Generating ld/sections.ld
+[5/7] Linking CXX executable ex_task.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.8.1
+Creating esp32s2 image...
+Merged 2 ELF sections
+Successfully created esp32s2 image.
+Generated D:/Repositorios/STR/ex_task/build/ex_task.bin
+[7/7] cmd.exe /C "cd /D D:\Repositorios\STR\ex_task\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/Repositorios/STR/ex_task/build/partition_table/partition-table.bin D:/Repositorios/STR/ex_task/build/ex_task.bin"
+ex_task.bin binary size 0x29770 bytes. Smallest app partition is 0x100000 bytes. 0xd6890 bytes (84%) free.

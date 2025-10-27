@@ -1,0 +1,11 @@
+dfu-util 0.11
+
+Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+Copyright 2010-2021 Tormod Volden and Stefan Schmidt
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+
+[0/1] cmd.exe /C "cd /D D:\Repositorios\STR\ex_mutex\build && C:\Espressif\tools\cmake\3.24.0\bin\cmake.exe -D ESP_DFU_BIN="D:/Repositorios/STR/ex_mutex/build/dfu.bin" -D ESP_DFU_PID="2" -P C:/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/run_dfu_util.cmake"
+FAILED: CMakeFiles/dfu-flash D:/Repositorios/STR/ex_mutex/build/CMakeFiles/dfu-flash 
+cmd.exe /C "cd /D D:\Repositorios\STR\ex_mutex\build && C:\Espressif\tools\cmake\3.24.0\bin\cmake.exe -D ESP_DFU_BIN="D:/Repositorios/STR/ex_mutex/build/dfu.bin" -D ESP_DFU_PID="2" -P C:/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/run_dfu_util.cmake"
+ninja: build stopped: subcommand failed.

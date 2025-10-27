@@ -1,0 +1,2 @@
+Command list: dfu-util;--list
+Cannot open DFU device 303a:0002 found on devnum 12 (LIBUSB_ERROR_NOT_FOUND)

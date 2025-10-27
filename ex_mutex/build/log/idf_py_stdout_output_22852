@@ -1,0 +1,188 @@
+[0;32mI (30) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Sep  7 2025 19:47:39[0m
+[0;32mI (31) boot: chip revision: v0.0[0m
+[0;32mI (31) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (31) boot.esp32s2: SPI Flash Size : 2MB[0m
+[0;32mI (31) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (32) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (33) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (34) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (35) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (36) boot: End of partition table[0m
+[0;32mI (36) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=08d84h ( 36228) map[0m
+[0;32mI (44) esp_image: segment 1: paddr=00018dac vaddr=3ffbfd80 size=01bach (  7084) load[0m
+[0;32mI (46) esp_image: segment 2: paddr=0001a960 vaddr=40024000 size=056b8h ( 22200) load[0m
+[0;32mI (52) esp_image: segment 3: paddr=00020020 vaddr=40080020 size=133f0h ( 78832) map[0m
+[0;32mI (68) esp_image: segment 4: paddr=00033418 vaddr=400296b8 size=066c8h ( 26312) load[0m
+[0;32mI (80) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (82) boot: Disabling RNG early entropy source...[0m
+[0;32mI (102) main_task: Started on CPU0[0m
+[0;32mI (102) main_task: Calling app_main()[0m
+[0;32mI (102) I2C: Leitura de temperatura[0m
+[0;32mI (102) Le Sensor: Temperatura: 26.900009
+[0m
+[0;32mI (102) main_task: Returned from app_main()[0m
+[0;31mE (1102) LCD: Timeout escrita do LCD[0m
+[0;31mE (2112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (4112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (6112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (7102) LCD: Timeout escrita do LCD[0m
+[0;31mE (8112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (10112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (12112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (13102) LCD: Timeout escrita do LCD[0m
+[0;31mE (14112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (16112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (18112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (19102) LCD: Timeout escrita do LCD[0m
+[0;31mE (20112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (22112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (24112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (25102) LCD: Timeout escrita do LCD[0m
+[0;31mE (26112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (28112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (30112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (31102) LCD: Timeout escrita do LCD[0m
+[0;31mE (32112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (34112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (36112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (37102) LCD: Timeout escrita do LCD[0m
+[0;31mE (38112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (40112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (42112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (43102) LCD: Timeout escrita do LCD[0m
+[0;31mE (44112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (46112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (48112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (49102) LCD: Timeout escrita do LCD[0m
+[0;31mE (50112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (52112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (54112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (55102) LCD: Timeout escrita do LCD[0m
+[0;31mE (56112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (58112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (60112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (61102) LCD: Timeout escrita do LCD[0m
+[0;31mE (62112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (64112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (66112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (67102) LCD: Timeout escrita do LCD[0m
+[0;31mE (68112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (70112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (72112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (73102) LCD: Timeout escrita do LCD[0m
+[0;31mE (74112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (76112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (78112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (79102) LCD: Timeout escrita do LCD[0m
+[0;31mE (80112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (82112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (84112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (85102) LCD: Timeout escrita do LCD[0m
+[0;31mE (86112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (88112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (90112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (91102) LCD: Timeout escrita do LCD[0m
+[0;31mE (92112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (94112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (96112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (97102) LCD: Timeout escrita do LCD[0m
+[0;31mE (98112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (100112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (102112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (103102) LCD: Timeout escrita do LCD[0m
+[0;31mE (104112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (106112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (108112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (109102) LCD: Timeout escrita do LCD[0m
+[0;31mE (110112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (112112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (114112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (115102) LCD: Timeout escrita do LCD[0m
+[0;31mE (116112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (118112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (120112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (121102) LCD: Timeout escrita do LCD[0m
+[0;31mE (122112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (124112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (126112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (127102) LCD: Timeout escrita do LCD[0m
+[0;31mE (128112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (130112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (132112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (133102) LCD: Timeout escrita do LCD[0m
+[0;31mE (134112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (136112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (138112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (139102) LCD: Timeout escrita do LCD[0m
+[0;31mE (140112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (142112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (144112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (145102) LCD: Timeout escrita do LCD[0m
+[0;31mE (146112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (148112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (150112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (151102) LCD: Timeout escrita do LCD[0m
+[0;31mE (152112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (154112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (156112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (157102) LCD: Timeout escrita do LCD[0m
+[0;31mE (158112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (160112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (162112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (163102) LCD: Timeout escrita do LCD[0m
+[0;31mE (164112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (166112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (168112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (169102) LCD: Timeout escrita do LCD[0m
+[0;31mE (170112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (172112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (174112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (175102) LCD: Timeout escrita do LCD[0m
+[0;31mE (176112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (178112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (180112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (181102) LCD: Timeout escrita do LCD[0m
+[0;31mE (182112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (184112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (186112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (187102) LCD: Timeout escrita do LCD[0m
+[0;31mE (188112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (190112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (192112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (193102) LCD: Timeout escrita do LCD[0m
+[0;31mE (194112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (196112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (198112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (199102) LCD: Timeout escrita do LCD[0m
+[0;31mE (200112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (202112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (204112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (205102) LCD: Timeout escrita do LCD[0m
+[0;31mE (206112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (208112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (210112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (211102) LCD: Timeout escrita do LCD[0m
+[0;31mE (212112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (214112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (216112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (217102) LCD: Timeout escrita do LCD[0m
+[0;31mE (218112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (220112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (222112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (223102) LCD: Timeout escrita do LCD[0m
+[0;31mE (224112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (226112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (228112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (229102) LCD: Timeout escrita do LCD[0m
+[0;31mE (230112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (232112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (234112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (235102) LCD: Timeout escrita do LCD[0m
+[0;31mE (236112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (238112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (240112) Leitura Sensor: Time out na leitura[0m
+[0;31mE (241102) LCD: Timeout escrita do LCD[0m
+[0;31mE (242112) Leitura Sensor: Time out na leitura[0m

@@ -1,0 +1,78 @@
+[0;32mI (30) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Sep  7 2025 19:47:39[0m
+[0;32mI (31) boot: chip revision: v0.0[0m
+[0;32mI (31) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (31) boot.esp32s2: SPI Flash Size : 2MB[0m
+[0;32mI (31) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (32) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (33) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (34) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (35) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (36) boot: End of partition table[0m
+[0;32mI (36) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=08d64h ( 36196) map[0m
+[0;32mI (44) esp_image: segment 1: paddr=00018d8c vaddr=3ffbfd80 size=01bach (  7084) load[0m
+[0;32mI (46) esp_image: segment 2: paddr=0001a940 vaddr=40024000 size=056d8h ( 22232) load[0m
+[0;32mI (52) esp_image: segment 3: paddr=00020020 vaddr=40080020 size=133d8h ( 78808) map[0m
+[0;32mI (68) esp_image: segment 4: paddr=00033400 vaddr=400296d8 size=066a8h ( 26280) load[0m
+[0;32mI (80) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (82) boot: Disabling RNG early entropy source...[0m
+[0;32mI (101) main_task: Started on CPU0[0m
+[0;32mI (101) main_task: Calling app_main()[0m
+[0;32mI (101) I2C: Leitura de temperatura[0m
+[0;32mI (101) Le Sensor: Temperatura: 26.900009
+[0m
+[0;32mI (101) main_task: Returned from app_main()[0m
+[0;31mE (1101) Display: Falha na escrita![0m
+[0;31mE (2111) Le Sensor: Falha na leitura![0m
+[0;31mE (4111) Le Sensor: Falha na leitura![0m
+[0;31mE (6111) Le Sensor: Falha na leitura![0m
+[0;31mE (7101) Display: Falha na escrita![0m
+[0;31mE (8111) Le Sensor: Falha na leitura![0m
+[0;31mE (10111) Le Sensor: Falha na leitura![0m
+[0;31mE (12111) Le Sensor: Falha na leitura![0m
+[0;31mE (13101) Display: Falha na escrita![0m
+[0;31mE (14111) Le Sensor: Falha na leitura![0m
+[0;31mE (16111) Le Sensor: Falha na leitura![0m
+[0;31mE (18111) Le Sensor: Falha na leitura![0m
+[0;31mE (19101) Display: Falha na escrita![0m
+[0;31mE (20111) Le Sensor: Falha na leitura![0m
+[0;31mE (22111) Le Sensor: Falha na leitura![0m
+[0;31mE (24111) Le Sensor: Falha na leitura![0m
+[0;31mE (25101) Display: Falha na escrita![0m
+[0;31mE (26111) Le Sensor: Falha na leitura![0m
+[0;31mE (28111) Le Sensor: Falha na leitura![0m
+[0;31mE (30111) Le Sensor: Falha na leitura![0m
+[0;31mE (31101) Display: Falha na escrita![0m
+[0;31mE (32111) Le Sensor: Falha na leitura![0m
+[0;31mE (34111) Le Sensor: Falha na leitura![0m
+[0;31mE (36111) Le Sensor: Falha na leitura![0m
+[0;31mE (37101) Display: Falha na escrita![0m
+[0;31mE (38111) Le Sensor: Falha na leitura![0m
+[0;31mE (40111) Le Sensor: Falha na leitura![0m
+[0;31mE (42111) Le Sensor: Falha na leitura![0m
+[0;31mE (43101) Display: Falha na escrita![0m
+[0;31mE (44111) Le Sensor: Falha na leitura![0m
+[0;31mE (46111) Le Sensor: Falha na leitura![0m
+[0;31mE (48111) Le Sensor: Falha na leitura![0m
+[0;31mE (49101) Display: Falha na escrita![0m
+[0;31mE (50111) Le Sensor: Falha na leitura![0m
+[0;31mE (52111) Le Sensor: Falha na leitura![0m
+[0;31mE (54111) Le Sensor: Falha na leitura![0m
+[0;31mE (55101) Display: Falha na escrita![0m
+[0;31mE (56111) Le Sensor: Falha na leitura![0m
+[0;31mE (58111) Le Sensor: Falha na leitura![0m
+[0;31mE (60111) Le Sensor: Falha na leitura![0m
+[0;31mE (61101) Display: Falha na escrita![0m
+[0;31mE (62111) Le Sensor: Falha na leitura![0m
+[0;31mE (64111) Le Sensor: Falha na leitura![0m
+[0;31mE (66111) Le Sensor: Falha na leitura![0m
+[0;31mE (67101) Display: Falha na escrita![0m
+[0;31mE (68111) Le Sensor: Falha na leitura![0m
+[0;31mE (70111) Le Sensor: Falha na leitura![0m
+[0;31mE (72111) Le Sensor: Falha na leitura![0m
+[0;31mE (73101) Display: Falha na escrita![0m
+[0;31mE (74111) Le Sensor: Falha na leitura![0m
+[0;31mE (76111) Le Sensor: Falha na leitura![0m
+[0;31mE (78111) Le Sensor: Falha na leitura![0m

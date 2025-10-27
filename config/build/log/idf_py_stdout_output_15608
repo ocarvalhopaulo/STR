@@ -1,0 +1,18 @@
+[0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\Repositorios\STR\config\build && D:\Programs\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_SIZE_TOOL=D:/Programs/Espressif/python_env/idf5.3_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D MAP_FILE=D:/Repositorios/STR/config/build/config.map -D OUTPUT_JSON= -P D:/Programs/Espressif/frameworks/esp-idf-v5.3.3/tools/cmake/run_size_tool.cmake"
+                            Memory Type Usage Summary                             
++--------------------------------------------------------------------------------+
+| Memory Type/Section | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+|---------------------+--------------+----------+----------------+---------------|
+| Flash Code          |        78266 |      1.0 |        7786022 |       7864288 |
+|    .text            |        78266 |      1.0 |                |               |
+| DIRAM               |        58471 |    33.99 |         113561 |        172032 |
+|    .text            |        48080 |    27.95 |                |               |
+|    .data            |         6988 |     4.06 |                |               |
+|    .bss             |         2376 |     1.38 |                |               |
+|    .vectors         |         1027 |      0.6 |                |               |
+| Flash Data          |        36020 |     0.87 |        4092716 |       4128736 |
+|    .rodata          |        35764 |     0.87 |                |               |
+|    .appdesc         |          256 |     0.01 |                |               |
+| RTC FAST            |           24 |     0.29 |           8168 |          8192 |
+|    .rtc_reserved    |           24 |     0.29 |                |               |
++--------------------------------------------------------------------------------+

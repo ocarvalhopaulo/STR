@@ -1,0 +1,27 @@
+[0;32mI (30) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Sep  7 2025 20:53:27[0m
+[0;32mI (31) boot: chip revision: v0.0[0m
+[0;32mI (31) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (31) boot.esp32s2: SPI Flash Size : 4MB[0m
+[0;32mI (31) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (32) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (33) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (34) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (35) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (36) boot: End of partition table[0m
+[0;32mI (36) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=0900ch ( 36876) map[0m
+[0;32mI (44) esp_image: segment 1: paddr=00019034 vaddr=3ffbfd80 size=01bdch (  7132) load[0m
+[0;32mI (47) esp_image: segment 2: paddr=0001ac18 vaddr=40024000 size=05400h ( 21504) load[0m
+[0;32mI (53) esp_image: segment 3: paddr=00020020 vaddr=40080020 size=1404ch ( 81996) map[0m
+[0;32mI (69) esp_image: segment 4: paddr=00034074 vaddr=40029400 size=06980h ( 27008) load[0m
+[0;32mI (82) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (83) boot: Disabling RNG early entropy source...[0m
+[0;32mI (103) main_task: Started on CPU0[0m
+[0;32mI (103) main_task: Calling app_main()[0m
+[0;32mI (103) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (113) gpio: GPIO[4]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (123) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (133) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (143) gpio: GPIO[15]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m

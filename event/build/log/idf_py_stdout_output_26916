@@ -1,0 +1,29 @@
+[0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\Repositorios\STR\event\build && D:\Programs\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D ESP_DFU_BIN="D:/Repositorios/STR/event/build/dfu.bin" -D ESP_DFU_PID="2" -P D:/Programs/Espressif/frameworks/esp-idf-v5.3.3/tools/cmake/run_dfu_util.cmake"
+dfu-util 0.11
+
+Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+Copyright 2010-2021 Tormod Volden and Stefan Schmidt
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+
+Opening DFU capable USB device...
+Device ID 303a:0002
+Run-Time device DFU version 0110
+Claiming USB DFU (Run-Time) Interface...
+Setting Alternate Interface zero...
+Determining device status...
+DFU state(0) = appIDLE, status(0) = No error condition is present
+Device really in Run-Time Mode, send DFU detach request...
+Device will detach and reattach...
+Opening DFU USB Device...
+Claiming USB DFU Interface...
+Setting Alternate Interface #0 ...
+Determining device status...
+DFU state(2) = dfuIDLE, status(0) = No error condition is present
+DFU mode device DFU version 0110
+Device returned transfer size 64
+Copying data from PC to DFU device
+Download	[                         ]   0%            0 bytesDownload	[                         ]   0%         1408 bytesDownload	[=                        ]   4%         8640 bytesDownload	[==                       ]   8%        17216 bytesDownload	[===                      ]  12%        25856 bytesDownload	[===                      ]  12%        27136 bytesDownload	[====                     ]  16%        34432 bytesDownload	[=====                    ]  20%        43072 bytesDownload	[======                   ]  24%        51648 bytesDownload	[======                   ]  25%        55488 bytesDownload	[=======                  ]  28%        60288 bytesDownload	[========                 ]  32%        68864 bytesDownload	[=========                ]  36%        77440 bytesDownload	[==========               ]  40%        86080 bytesDownload	[===========              ]  44%        94656 bytesDownload	[===========              ]  46%       100928 bytesDownload	[============             ]  48%       103296 bytesDownload	[=============            ]  52%       111872 bytesDownload	[==============           ]  56%       120512 bytesDownload	[===============          ]  60%       129088 bytesDownload	[================         ]  64%       137728 bytesDownload	[================         ]  67%       145984 bytesDownload	[=================        ]  68%       146304 bytesDownload	[==================       ]  72%       154880 bytesDownload	[===================      ]  76%       163520 bytesDownload	[====================     ]  80%       172096 bytesDownload	[=====================    ]  84%       180736 bytesDownload	[======================   ]  88%       189312 bytesDownload	[======================   ]  90%       193856 bytesDownload	[=======================  ]  92%       197952 bytesDownload	[======================== ]  96%       206528 bytesDownload	[=========================] 100%       215040 bytes
+Download done.
+DFU state(2) = dfuIDLE, status(0) = No error condition is present
+Done!

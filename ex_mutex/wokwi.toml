@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'build\ex_mutex.bin'
+elf = 'build\ex_mutex.elf'
